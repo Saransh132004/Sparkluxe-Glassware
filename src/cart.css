@@ -1,0 +1,167 @@
+/* CartPage.css */
+/* Add this CSS to your cart page or a global stylesheet */
+
+/* Styling for the product exists message */
+.product-exists-message {
+  position: fixed;
+  bottom: 20px; /* Adjust this value to change the vertical position */
+  right: 20px; /* Adjust this value to change the horizontal position */
+  background-color: #f44336; /* Red background color */
+  color: white; /* Text color */
+  padding: 10px 20px; /* Padding around the text */
+  border-radius: 4px; /* Rounded corners */
+  display: none; /* Initially hidden */
+  z-index: 999; /* Ensure it appears on top of other content */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optional box shadow for a raised effect */
+}
+
+/* Styling for the close button (if needed) */
+.product-exists-message .close-button {
+  float: right;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+}
+
+/* Hover effect for the close button (if needed) */
+.product-exists-message .close-button:hover {
+  color: #ccc;
+}
+
+.cart-page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  margin-bottom: 100px;
+}
+
+h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 5px;
+}
+
+.empty-cart img{
+  padding: 80px;
+  width: 710px;
+
+}
+
+.cart-items {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.item-info {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.item-image {
+  max-width: 80px;
+  max-height: 80px;
+  margin-right: 10px;
+}
+
+.item-details {
+  flex: 1;
+}
+
+/* h3 {
+  font-size: 18px;
+  margin: 0;
+} */
+
+.item-options {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+}
+
+input[type="number"] {
+  width: 50px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+select {
+  width: 100px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+.item-total {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+button {
+  background-color: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+button:hover {
+  background-color: #c0392b;
+}
+
+.cart-summary {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.cart-summary p {
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+.cart-summary button {
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 16px;
+}
+
+.cart-summary button:hover {
+  background-color: #2980b9;
+}
+
+.buy-now-button {
+  background-color: orange; /* Change the background color to your preference */
+  color: #fff; /* Change the text color to your preference */
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-left: 10px; /* Add some space between the buttons */
+}

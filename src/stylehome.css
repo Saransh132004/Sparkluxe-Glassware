@@ -1,0 +1,307 @@
+
+/* stylehome.css */
+
+/* Add your existing styles here */
+
+/* Style for the active slide */
+
+  
+  /* Other styles... */
+
+.des{
+    text-align: center;
+}
+
+.hero9 {
+    position: relative;
+    width: 100%;
+    height: 90vh; /* Set the desired height for the image slider */
+    overflow: hidden;
+  }
+  
+  .hero9 img {
+    position: absolute;
+    /* top: 0; */
+    /* left: 0; */
+    width: 100%;
+    height: auto;
+    /* object-fit: cover;  */
+    opacity: 0; /* Initially hide all images */
+    transition: opacity 0.5s ease-in-out; /* Smooth transition for fading */
+  }
+  
+  .hero9 img.slide {
+    opacity: 1; /* Show the current image with full opacity */
+  }
+  .overlay {
+    position: absolute;
+    top: 50%;
+    left: 5%; /* Adjust the left positioning as needed */
+    transform: translateY(-50%);
+    text-align: left; /* Align text to the left */
+    color: white;
+    padding-right: 100px;
+    bottom: 30%;
+  }
+
+  .overlay p7{
+    font-size: 100px;
+    font-family: 'Courier New', Courier, monospace;
+  }
+.overlay p7 p10 {
+    padding-left: 300px;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+#feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 50px;
+}
+
+.fe-box {
+    width: 180px;
+    text-align: center;
+    padding: 60px 10px;
+    box-shadow: 10px 10px 34px rgba(0, 0, 0, 0.4);
+    border: 1px solid #cce7d0;
+    border-radius: 20px;
+    margin: 15px 0;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.fe-box:hover {
+    box-shadow: 10px 10px 54px rgba(0, 0, 0, 0.43);
+}
+
+.fe-box img {
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.fe-box h6 {
+    display: inline-block;
+    padding: 9px 8px 6px 8px;
+    line-height: 1;
+    border-radius: 20px;
+    color: #088178;
+    background-color: pink;
+}
+
+.fe-box:nth-child(2) h6 {
+    background-color: #cdebbc;
+}
+
+.fe-box:nth-child(3) h6 {
+    background-color: #d1e8f8;
+}
+
+.fe-box:nth-child(4) h6 {
+    background-color: #cdd4f8;
+}
+
+.fe-box:nth-child(6) h6 {
+    background-color: #fff2e5;
+}
+
+
+/*featured product*/
+
+#product1 h2{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 15px;
+}
+#product1 p{
+    text-align: center;
+    font-size: 20px;
+}
+
+
+
+#product1 {
+    text-align: left;
+}
+
+#product1 .pro-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: 20px;
+    margin-bottom: 80px;
+}
+
+#product1 .pro {
+    width: calc(23% - 20px); /* Adjusted width to account for margins */
+    min-width: 250px;
+    padding: 10px 12px;
+    border: 1px solid #cce7d0;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 20px 20px 30px rgba(0, 0, 0, 0.02);
+    margin: 15px 0;
+    transition: 0.2s ease;
+    position: relative;
+}
+
+#product1 .pro:hover {
+    box-shadow: 20px 20px 30px lightblue;
+}
+
+#product1 .pro img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+#product1 .pro.des {
+    text-align: start;
+    padding: 10px 0;
+}
+
+#product1 .pro.des span {
+    color: #606063;
+    font-size: 12px;
+}
+
+#product1 .pro.des h5 {
+    padding-top: 7px;
+    color: #1a1a1a;
+    font-size: 14px;
+}
+
+#product1 .star {
+    font-size: 12px;
+    color: rgb(243, 181, 25);
+}
+
+#product1 .pro.des h4 {
+    padding-top: 7px;
+    color: #088178;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+#product1.pro.cart{
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50px;
+    background-color: #e8f6ea;
+    font-weight: 500;
+    color: #088178;
+    position: relative;
+    bottom: 20px;
+    right: 10px;
+
+}
+
+
+
+
+/* .center {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 10%;
+  } */
+  #banner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url("images/b134cbf0277b46ccd87d3dc659626f4c.jpg");
+    width: 100%;
+    height: 40vh;
+    background-size: cover;
+    background-position: center;
+
+}
+
+#banner h4{
+    font-size: 16px;
+    color: #d1e8f8;
+}
+#banner h2{
+    font-size: 30px;
+    padding: 10px 0;
+    color: #d1e8f8;
+}
+
+#banner h2 span{
+    color: #088178;
+}
+
+#banner button:hover{
+    background-color: #088178;
+    color: #fff;
+}
+
+#newsletter{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    background-image: url("./images/bk13.jpg");
+    background-repeat: no-repeat;
+    background-position: 20% 30%;
+    background-color: grey;
+
+}
+
+#newsletter p{
+    font-size: 14px;
+    font-weight: 600;
+    color: #818ea0;
+
+}
+
+#newsletter p span{
+    color: #818;
+
+}
+
+#newsletter .form{
+    display: flex;
+    width: 40%
+}
+#newsletter input{
+    height:3.125rem;
+    padding: 0 1.25em;
+    font-size: 14px;
+    width: 100%;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    outline: none;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+
+}
+
+#newsletter button{
+    background-color: #088178;
+    color: #fff;
+    white-space: nowrap;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+
+
+}
+.normal h4{
+    background-color: #088178;
+    color: #fff;
+    
+    
+
+}
+/* Responsive CSS for the images in the .pro elements */
+.pro img {
+    max-width: 100%;
+    height: auto;
+  }
+  

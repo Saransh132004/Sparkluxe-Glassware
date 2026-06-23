@@ -1,0 +1,36 @@
+/* LearnMore.css */
+.learn-more {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.learn-more p8 {
+    font-size: 20px;
+}
+
+.learn-more h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.learn-more h2 {
+  font-size: 22px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.learn-more p {
+  margin-bottom: 20px;
+}
+
+.learn-more a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.learn-more a:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,65 @@
+.brand-catalog {
+  text-align: center;
+  margin-bottom: 300px;
+
+}
+
+.brand-catalog h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  margin-top: 50px;
+}
+
+.brand-pdf {
+  display: inline-block;
+  margin: 20px;
+}
+
+.brand-pdf img {
+  width: 400px; /* Adjust the width as needed */
+  height: 300px; /* Adjust the height as needed */
+  border: 2px solid #ccc; /* Add a border for a neat look */
+  border-radius: 10px; /* Add rounded corners for a modern look */
+  transition: transform 0.3s ease; /* Add a smooth hover effect */
+}
+
+.brand-pdf img:hover {
+  transform: scale(1.1); /* Scale up the image on hover */
+}
+
+.brand-pdf p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Style the download link */
+a.download-link {
+  display: block;
+  text-decoration: none;
+  margin-top: 20px;
+  background-color: #007BFF;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+}
+
+a.download-link:hover {
+  background-color: #0056b3;
+}
+
+@media screen and (min-width: 768px) {
+  .brand-pdf {
+    display: inline-block;
+    margin: 20px;
+  }
+}
+
+/* Styles for smaller screens (e.g., mobile devices) */
+@media screen and (max-width: 767px) {
+  .brand-pdf {
+    display: block;
+    margin: 20px auto;
+  }
+}

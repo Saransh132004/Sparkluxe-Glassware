@@ -1,0 +1,38 @@
+/* Add your global styling here */
+
+.privacy-policy {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .privacy-policy h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  
+  .privacy-policy h2 {
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+  
+  .privacy-policy p {
+    margin-bottom: 20px;
+  }
+  
+  /* Style links */
+  .privacy-policy a {
+    color: #007bff;
+    text-decoration: none;
+  }
+  
+  .privacy-policy a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Add any additional styling you need */
+  

@@ -1,0 +1,114 @@
+/* ProductDescription.css */
+.product-description {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    max-width: 500px;
+    width: 100%;
+    z-index: 1000;
+    max-inline-size: -webkit-fill-available;
+  }
+  
+  .product-description-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .product-description-img {
+    max-width: 200px;
+    max-height: 200px;
+    margin-right: 20px;
+  }
+  
+  .product-description-details {
+    flex: 1;
+  }
+  
+  .product-description-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .product-description-text {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  
+  .product-description-price {
+    font-size: 16px;
+    font-weight: bold;
+  }
+  
+  .close-button {
+    background-color: #f44336;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 20px;
+  }
+  
+  .close-button:hover {
+    background-color: #d32f2f;
+  }
+  
+  .product-description-text label {
+    margin-right: 10px; 
+    margin-left: 10px;/* Add space between labels */
+  } 
+
+
+  .action-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding-left: 37px;
+  }
+  
+  .add-to-cart-button {
+    background-color: #4caf50;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .add-to-cart-button:hover {
+    background-color: #45a049;
+  }
+
+  /* ProductDescription.css */
+/* Existing styles */
+
+/* Animation for the checkmark */
+@keyframes checkmark {
+    0% {
+      transform: scaleX(0);
+      opacity: 0;
+    }
+    50% {
+      transform: scaleX(1.2);
+      opacity: 1;
+    }
+    100% {
+      transform: scaleX(1);
+      opacity: 0;
+    }
+  }
+  
+  /* Apply the animation to the success button */
+  .add-to-cart-button.success {
+    color: white; /* Change color to green */
+    animation: checkmark 0.5s ease-in-out;
+    transform-origin: center;
+  }
+  
